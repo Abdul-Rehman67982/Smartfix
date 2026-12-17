@@ -1,0 +1,1 @@
+"""SmartFix API application package."""

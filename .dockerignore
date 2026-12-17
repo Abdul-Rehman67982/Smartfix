@@ -1,0 +1,53 @@
+.git
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Private uploads and generated user data
+uploads/
+**/uploads/
+storage/
+**/storage/
+
+# Python environments and generated files
+.venv/
+venv/
+env/
+ENV/
+**/.venv/
+**/venv/
+**/env/
+**/ENV/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+**/.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.log
+logs/
+*.tmp
+*.temp
+
+# IDE, OS, and VCS metadata
+.git/
+**/.git/
+.vscode/
+**/.vscode/
+.idea/
+**/.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local databases, caches, and large source assets not used in the backend image
+*.db
+*.sqlite
+*.sqlite3
+node_modules/
+**/node_modules/
+agent/
